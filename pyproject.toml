@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "midcircuit-fraudproofs"
+version = "0.1.0"
+description = "Rung 9 of the QCCD-native chain: mid-circuit measurement claims answered with certificates, not re-execution."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["midcircuit_fraudproofs*"]
